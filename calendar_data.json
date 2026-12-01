@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-11-30 15:35:20 JST",
+    "updated_at": "2026-12-01 10:14:11 JST",
     "source_timezone_note": "date/time fields are exactly as displayed on forexfactory.com at scrape time (site default: America/New York)",
     "events": [
         {
@@ -14,6 +14,13 @@
             "time": "All Day",
             "currency": "All",
             "event": "OPEC Meetings",
+            "impact": "Medium"
+        },
+        {
+            "date": "Sun Nov 29",
+            "time": "All Day",
+            "currency": "EUR",
+            "event": "Spanish Parliamentary Election",
             "impact": "Medium"
         },
         {
@@ -144,7 +151,7 @@
         },
         {
             "date": "Mon Nov 30",
-            "time": "3:30am",
+            "time": "3:32am",
             "currency": "GBP",
             "event": "Net Lending to Individuals m/m",
             "impact": "Low"
@@ -718,6 +725,13 @@
         },
         {
             "date": "Fri Dec 4",
+            "time": "8:30am",
+            "currency": "EUR",
+            "event": "German Buba President Nagel Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 4",
             "time": "9:00am",
             "currency": "CAD",
             "event": "Ivey PMI",
@@ -736,13 +750,6 @@
             "currency": "USD",
             "event": "Prelim UoM Inflation Expectations",
             "impact": "Medium"
-        },
-        {
-            "date": "Fri Dec 4",
-            "time": "9:30am",
-            "currency": "EUR",
-            "event": "German Buba President Nagel Speaks",
-            "impact": "Low"
         }
     ]
 }
