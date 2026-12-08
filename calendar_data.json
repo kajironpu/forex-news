@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-07 16:18:20 JST",
+    "updated_at": "2026-12-08 10:39:44 JST",
     "source_timezone_note": "Event date/time are preserved from the Forex Factory weekly JSON feed without timezone conversion.",
     "events": [
         {
@@ -32,7 +32,7 @@
         },
         {
             "date": "Mon Dec 7",
-            "time": "2:00am",
+            "time": "2:04am",
             "currency": "GBP",
             "event": "Lloyds HPI m/m",
             "impact": "Low"
@@ -382,6 +382,13 @@
         },
         {
             "date": "Wed Dec 9",
+            "time": "5:00am",
+            "currency": "GBP",
+            "event": "MPC Member Breeden Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 9",
             "time": "9:45am",
             "currency": "CAD",
             "event": "BOC Rate Statement",
@@ -598,6 +605,13 @@
             "impact": "Low"
         },
         {
+            "date": "Thu Dec 10",
+            "time": "7:03pm",
+            "currency": "AUD",
+            "event": "Mid-Year Economic and Fiscal Outlook",
+            "impact": "Low"
+        },
+        {
             "date": "Fri Dec 11",
             "time": "2:00am",
             "currency": "GBP",
@@ -672,13 +686,6 @@
             "time": "5:15am",
             "currency": "EUR",
             "event": "ECOFIN Meetings",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "5:33am",
-            "currency": "EUR",
-            "event": "Italian 10-y Bond Auction",
             "impact": "Low"
         },
         {
