@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-14 16:33:09 JST",
+    "updated_at": "2026-12-15 18:51:31 JST",
     "source_timezone_note": "Event date/time are preserved from the Forex Factory weekly JSON feed without timezone conversion.",
     "events": [
         {
@@ -46,14 +46,14 @@
         },
         {
             "date": "Mon Dec 14",
-            "time": "4:03am",
+            "time": "4:02am",
             "currency": "CNY",
             "event": "M2 Money Supply y/y",
             "impact": "Low"
         },
         {
             "date": "Mon Dec 14",
-            "time": "4:03am",
+            "time": "4:02am",
             "currency": "CNY",
             "event": "New Loans",
             "impact": "Low"
@@ -78,13 +78,6 @@
             "currency": "CAD",
             "event": "Trimmed CPI y/y",
             "impact": "High"
-        },
-        {
-            "date": "Mon Dec 14",
-            "time": "8:30am",
-            "currency": "CAD",
-            "event": "Common CPI y/y",
-            "impact": "Medium"
         },
         {
             "date": "Mon Dec 14",
