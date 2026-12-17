@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-17 21:41:29 JST",
+    "updated_at": "2026-12-18 06:54:58 JST",
     "source_timezone_note": "Event date/time are preserved from the Forex Factory weekly JSON feed without timezone conversion.",
     "events": [
         {
@@ -700,13 +700,6 @@
             "time": "8:30am",
             "currency": "CAD",
             "event": "IPPI m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 17",
-            "time": "8:30am",
-            "currency": "CAD",
-            "event": "NHPI m/m",
             "impact": "Low"
         },
         {
