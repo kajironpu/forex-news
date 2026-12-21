@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-21 06:19:13 JST",
+    "updated_at": "2026-12-21 13:52:17 JST",
     "source_timezone_note": "Event date/time are preserved from the Forex Factory weekly JSON feed without timezone conversion.",
     "events": [
         {
@@ -28,13 +28,6 @@
             "time": "9:00pm",
             "currency": "NZD",
             "event": "Credit Card Spending y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 21",
-            "time": "2:02am",
-            "currency": "CNY",
-            "event": "Foreign Direct Investment ytd/y",
             "impact": "Low"
         },
         {
@@ -91,6 +84,13 @@
             "time": "2:00am",
             "currency": "GBP",
             "event": "Revised Business Investment q/q",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 22",
+            "time": "2:02am",
+            "currency": "CNY",
+            "event": "Foreign Direct Investment ytd/y",
             "impact": "Low"
         },
         {
