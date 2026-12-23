@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-23 22:26:20 JST",
+    "updated_at": "2026-12-24 07:43:06 JST",
     "source_timezone_note": "Event date/time are preserved from the Forex Factory weekly JSON feed without timezone conversion.",
     "events": [
         {
@@ -214,6 +214,13 @@
         },
         {
             "date": "Wed Dec 23",
+            "time": "8:30am",
+            "currency": "USD",
+            "event": "Unemployment Claims",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 23",
             "time": "10:00am",
             "currency": "USD",
             "event": "New Home Sales",
@@ -267,13 +274,6 @@
             "currency": "EUR",
             "event": "German Bank Holiday",
             "impact": "Non-Economic"
-        },
-        {
-            "date": "Thu Dec 24",
-            "time": "8:30am",
-            "currency": "USD",
-            "event": "Unemployment Claims",
-            "impact": "Low"
         },
         {
             "date": "Thu Dec 24",
