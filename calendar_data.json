@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-23 14:29:38 JST",
+    "updated_at": "2026-12-23 22:26:20 JST",
     "source_timezone_note": "Event date/time are preserved from the Forex Factory weekly JSON feed without timezone conversion.",
     "events": [
         {
@@ -151,13 +151,6 @@
         },
         {
             "date": "Wed Dec 23",
-            "time": "2:02am",
-            "currency": "CNY",
-            "event": "Foreign Direct Investment ytd/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
             "time": "4:00am",
             "currency": "CHF",
             "event": "UBS Economic Expectations",
@@ -260,6 +253,13 @@
             "currency": "JPY",
             "event": "BOJ Gov Ueda Speaks",
             "impact": "High"
+        },
+        {
+            "date": "Thu Dec 24",
+            "time": "2:02am",
+            "currency": "CNY",
+            "event": "Foreign Direct Investment ytd/y",
+            "impact": "Low"
         },
         {
             "date": "Thu Dec 24",
