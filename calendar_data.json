@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-24 07:43:06 JST",
+    "updated_at": "2026-12-24 14:33:41 JST",
     "source_timezone_note": "Event date/time are preserved from the Forex Factory weekly JSON feed without timezone conversion.",
     "events": [
         {
@@ -256,7 +256,7 @@
         },
         {
             "date": "Wed Dec 23",
-            "time": "8:05pm",
+            "time": "10:44pm",
             "currency": "JPY",
             "event": "BOJ Gov Ueda Speaks",
             "impact": "High"
